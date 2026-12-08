@@ -323,12 +323,12 @@ footer b{color:var(--pink);}
     <table class="keys-table">
       <tr><th>Tecla</th><th>Nota</th><th>Tecla</th><th>Nota</th></tr>
       <tr><td><kbd>A</kbd></td><td>Dó (C4)</td><td><kbd>W</kbd></td><td>Dó#</td></tr>
-      <tr><td><kbd>S</kbd></td><td>Ré (D4)</td><td><kbd>E</kbd></td><td>Ré#</td></tr>
+      <tr><td><kbd>S</kbd></td><td>Ré (D4)</td><td><kbd>E</kbd></td><td>Mi♭</td></tr>
       <tr><td><kbd>D</kbd></td><td>Mi (E4)</td><td><kbd>T</kbd></td><td>Fá#</td></tr>
       <tr><td><kbd>F</kbd></td><td>Fá (F4)</td><td><kbd>Y</kbd></td><td>Sol#</td></tr>
-      <tr><td><kbd>G</kbd></td><td>Sol (G4)</td><td><kbd>U</kbd></td><td>Lá#</td></tr>
+      <tr><td><kbd>G</kbd></td><td>Sol (G4)</td><td><kbd>U</kbd></td><td>Si♭</td></tr>
       <tr><td><kbd>H</kbd></td><td>Lá (A4)</td><td><kbd>O</kbd></td><td>Dó# (C#5)</td></tr>
-      <tr><td><kbd>J</kbd></td><td>Si (B4)</td><td><kbd>P</kbd></td><td>Ré# (D#5)</td></tr>
+      <tr><td><kbd>J</kbd></td><td>Si (B4)</td><td><kbd>P</kbd></td><td>Mi♭ (D#5)</td></tr>
       <tr><td><kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd></td><td>Dó5 Ré5 Mi5</td><td><kbd>Z</kbd> / <kbd>X</kbd></td><td>Oitava − / +</td></tr>
     </table>
     <h2>🎼 E a versão original?</h2>
@@ -347,7 +347,7 @@ footer b{color:var(--pink);}
 'use strict';
 /* ================= DADOS MUSICAIS ================= */
 const NOTE_NAMES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
-const NOTE_PT = ['Dó','Dó#','Ré','Ré#','Mi','Fá','Fá#','Sol','Sol#','Lá','Lá#','Si'];
+const NOTE_PT = ['Dó','Dó#','Ré','Mi♭','Mi','Fá','Fá#','Sol','Sol#','Lá','Si♭','Si'];
 const midiName = m => NOTE_NAMES[m % 12] + (Math.floor(m / 12) - 1);
 const midiNamePt = m => NOTE_PT[m % 12] + (Math.floor(m / 12) - 1);
 const midiFreq = m => 440 * Math.pow(2, (m - 69) / 12);
