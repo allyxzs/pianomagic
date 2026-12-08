@@ -5,7 +5,7 @@
 ![PianoMagic — Mrs. Magic em modo notas caindo](assets/demo.gif)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML-CSS-JS-ff5c8a?style=for-the-badge" alt="HTML CSS JS">
+  <img src="https://img.shields.io/badge/HTML_CSS_JS-ff5c8a?style=for-the-badge" alt="HTML CSS JS">
   <img src="https://img.shields.io/badge/zero-dependências-4ade80?style=for-the-badge" alt="Zero dependências">
   <img src="https://img.shields.io/badge/pt--BR-100%25-ffd166?style=for-the-badge" alt="pt-BR">
 </p>
